@@ -9,11 +9,22 @@ async function loadConfig() {
     const config = await response.json();
     $("#tagline").textContent = config.tagline || "";
     $("#introduction").textContent = config.introduction || "";
+    const logoSource = config.logo || "/assets/kizoku.png";
     const logo = $("#clan-logo");
-    if (config.logo) {
-      logo.src = config.logo;
-      logo.onload = () => { logo.style.display = "block"; $(".logo-fallback").style.display = "none"; };
-    }
+    const brandLogo = $("#brand-logo");
+    const aboutLogo = $("#about-logo");
+    [logo, brandLogo, aboutLogo].forEach((image) => {
+      if (!image) return;
+      image.src = logoSource;
+      image.addEventListener("load", () => {
+        image.classList.add("loaded");
+        if (image === logo) $(".logo-fallback").style.display = "none";
+      }, { once: true });
+      image.addEventListener("error", () => {
+        image.classList.add("image-error");
+        if (image === logo) $(".logo-fallback").style.display = "grid";
+      }, { once: true });
+    });
     admins = Array.isArray(config.admins) ? config.admins : [];
     renderAdmins();
   } catch (error) {
