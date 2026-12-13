@@ -58,9 +58,9 @@
     "minimumAge": 14
   },
   "links": {
-    "generation1": "https://chat.whatsapp.com/IQ8aaXdOnvQFxRDPVLZpnk?s=cl&p=a&iam=2",
-    "generation2": "",
-    "generation3": ""
+    "gen1": "https://chat.whatsapp.com/IQ8aaXdOnvQFxRDPVLZpnk?s=cl&p=a&iam=2",
+    "gen2": "",
+    "gen3": ""
   },
   "groupDescription": "Selamat! Kamu telah melewati seleksi. Pilih grup gen yang sesuai untuk melanjutkan proses bergabung. Pastikan membaca peraturan grup setelah masuk."
 }
