@@ -50,7 +50,7 @@
     ]
   },
   "selection": {
-    "videosToCheck": 8,
+    "videosToCheck": 1,
     "requireNickname": true,
     "requireBio": false,
     "requireHashtag": true,
