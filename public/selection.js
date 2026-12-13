@@ -230,6 +230,11 @@ $("#age-form").addEventListener("submit", (event) => {
     config = await response.json();
     config.requirements ||= { cn: [], bio: [], hashtags: [] };
     config.selection ||= {};
+    const selectionLogo = $("#selection-brand-logo");
+    if (selectionLogo) {
+      selectionLogo.src = config.logo || "/assets/kizoku.png";
+      selectionLogo.alt = "Logo KIZOKU";
+    }
   } catch (error) {
     setMessage(error.message, "error");
     $("#username-form button").disabled = true;
