@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09101f">
+  <meta name="description" content="Pengenalan marga KIZOKU dan portal seleksi anggota.">
+  <title>KIZOKU — Official Clan</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient-fx" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="KIZOKU home"><span class="brand-mark">K</span><span>KIZOKU</span></a>
+    <div class="menu-wrap">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu-dropdown" id="menu-dropdown" aria-label="Menu utama">
+        <a href="#about">Tentang Marga</a>
+        <a href="#admins">Daftar Admin</a>
+        <a href="/seleksi">Mulai Seleksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">OFFICIAL CLAN INTRODUCTION</p>
+        <h1>WELCOME TO <span>KIZOKU</span></h1>
+        <p id="tagline" class="lead">Kizoku Team — tempat membangun persaudaraan dan berkembang bersama.</p>
+        <div class="hero-actions"><a class="button primary" href="#about">Kenali Marga</a><a class="button ghost" href="/seleksi">Lihat Seleksi <span>↗</span></a></div>
+        <div class="hero-meta"><span class="live-dot"></span> KIZOKU TEAM <span class="meta-line"></span> EST. COMMUNITY</div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="logo-frame"><img id="clan-logo" src="/assets/kizoku.png" alt="Logo KIZOKU"><span class="logo-fallback">K</span></div><span class="art-caption">UNITY · RESPECT · GROWTH</span></div>
+    </section>
+
+    <section id="about" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT THE CLAN</p><h2>Lebih dari sekadar <span>marga.</span></h2></div>
+      <div class="about-card"><div class="about-symbol">K.</div><div><h3>Our identity</h3><p id="introduction">KIZOKU adalah marga/team yang mengutamakan kebersamaan, kreativitas, dan rasa saling menghargai.</p></div></div>
+    </section>
+
+    <section id="admins" class="section wrap">
+      <div class="section-heading split-heading"><div><p class="eyebrow">02 / THE PEOPLE</p><h2>Kenali para <span>admin.</span></h2></div><div class="carousel-controls"><button id="prev-admin" class="round-button" aria-label="Admin sebelumnya">←</button><button id="next-admin" class="round-button" aria-label="Admin berikutnya">→</button></div></div>
+      <div id="admin-carousel" class="admin-carousel" aria-live="polite"></div>
+      <div id="carousel-dots" class="carousel-dots"></div>
+    </section>
+
+    <section class="selection-banner wrap">
+      <div><p class="eyebrow">YOUR JOURNEY STARTS HERE</p><h2>Siap menjadi bagian dari <span>KIZOKU?</span></h2><p>Ikuti tahapan seleksi dan pastikan akun TikTok kamu memenuhi persyaratan marga.</p></div>
+      <a class="button primary large" href="/seleksi">Mulai Seleksi <span>↗</span></a>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>KIZOKU TEAM</span><span>Built for the community.</span></footer>
+  <script src="/home.js" defer></script>
+</body>
+</html>
