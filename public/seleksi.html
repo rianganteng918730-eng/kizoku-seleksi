@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09101f">
+  <title>Seleksi KIZOKU</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="selection-page">
+  <div class="ambient-fx" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">K</span><span>KIZOKU</span></a>
+    <a class="back-link" href="/">← Kembali ke beranda</a>
+  </header>
+  <main class="selection-wrap">
+    <div class="selection-heading"><p class="eyebrow">KIZOKU MEMBER REGISTRATION</p><h1>Join the <span>clan.</span></h1><p>Ikuti pemeriksaan akun TikTok dalam beberapa langkah.</p></div>
+    <div class="step-track"><div class="step active" id="step-indicator-1"><b>01</b><span>Username</span></div><i></i><div class="step" id="step-indicator-2"><b>02</b><span>Akun TikTok</span></div><i></i><div class="step" id="step-indicator-3"><b>03</b><span>Umur</span></div></div>
+
+    <section id="username-panel" class="panel">
+      <p class="eyebrow">STEP 01</p><h2>Pemeriksaan awal</h2><p class="muted">Masukkan username TikTok tanpa atau dengan tanda @.</p>
+      <form id="username-form">
+        <label for="username">Username TikTok</label>
+        <div class="username-input"><span>@</span><input id="username" name="username" placeholder="usernamekamu" autocomplete="off" maxlength="24" required><button class="button primary" type="submit">Periksa akun</button></div>
+      </form>
+      <div id="profile-result" class="profile-result hidden"></div>
+      <p id="lookup-message" class="status-message" role="status"></p>
+    </section>
+
+    <section id="requirements-panel" class="panel hidden">
+      <div class="panel-top"><div><p class="eyebrow">STEP 02</p><h2>Persiapkan akunmu</h2></div><button id="change-user" class="text-button">Ganti akun</button></div>
+      <div id="selected-profile" class="selected-profile"></div>
+      <p class="muted">Salin persyaratan di bawah, sesuaikan akun TikTok, lalu jalankan pemeriksaan akhir.</p>
+      <div class="requirement-grid">
+        <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">CN</span><div><h3>Clan Name</h3><p>Gunakan salah satu CN berikut.</p></div></div><div id="cn-list" class="copy-list"></div></article>
+        <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">BIO</span><div><h3>Bio marga</h3><p>Tambahkan salah satu teks bio.</p></div></div><div id="bio-list" class="copy-list"></div></article>
+        <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">#</span><div><h3>Hashtag video</h3><p>Salah satu hashtag harus ada di caption video terbaru.</p></div></div><div id="hashtag-list" class="copy-list"></div></article>
+      </div>
+      <div class="check-area"><div><h3>Semua sudah disiapkan?</h3><p class="muted">Pemeriksaan menggunakan data profil dan maksimal 8 video yang dikembalikan scraper.</p></div><button id="run-check" class="button primary large">Mulai Pengecekan <span>↗</span></button></div>
+      <div id="check-result" class="check-result hidden" aria-live="polite"></div>
+    </section>
+
+    <section id="age-panel" class="panel hidden">
+      <p class="eyebrow">FINAL STEP / AGE VERIFICATION</p>
+      <h2>Verifikasi umur</h2>
+      <p class="muted">Persyaratan akun TikTok wajib sudah terpenuhi. Masukkan usia kamu untuk melanjutkan. Minimal usia adalah 14 tahun.</p>
+      <form id="age-form">
+        <label for="user-age">Usia kamu saat ini</label>
+        <div class="username-input age-input">
+          <input id="user-age" name="age" type="number" inputmode="numeric" min="14" max="99" placeholder="Masukkan usia (tahun)" required>
+          <span>tahun</span>
+          <button class="button primary" type="submit">Verifikasi umur</button>
+        </div>
+      </form>
+      <p id="age-message" class="status-message" role="status"></p>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>KIZOKU TEAM</span><span>Selection portal</span></footer>
+  <script src="/selection.js" defer></script>
+</body>
+</html>
