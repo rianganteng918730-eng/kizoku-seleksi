@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/seleksi",
+      "destination": "/seleksi.html"
+    },
+    {
+      "source": "/grup",
+      "destination": "/grup.html"
+    }
+  ]
+}
