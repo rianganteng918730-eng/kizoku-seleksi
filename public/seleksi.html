@@ -10,7 +10,7 @@
 <body class="selection-page">
   <div class="ambient-fx" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
   <header class="topbar">
-    <a class="brand" href="/"><span class="brand-mark">K</span><span>KIZOKU</span></a>
+    <a class="brand" href="/" aria-label="KIZOKU home"><span class="brand-mark"><img id="selection-brand-logo" src="/assets/kizoku.png" alt="Logo KIZOKU"></span><span>KIZOKU</span></a>
     <a class="back-link" href="/">← Kembali ke beranda</a>
   </header>
   <main class="selection-wrap">
@@ -18,7 +18,7 @@
     <div class="step-track"><div class="step active" id="step-indicator-1"><b>01</b><span>Username</span></div><i></i><div class="step" id="step-indicator-2"><b>02</b><span>Akun TikTok</span></div><i></i><div class="step" id="step-indicator-3"><b>03</b><span>Umur</span></div></div>
 
     <section id="username-panel" class="panel">
-      <p class="eyebrow">STEP 01</p><h2>Pemeriksaan awal</h2><p class="muted">Masukkan username TikTok tanpa atau dengan tanda @.</p>
+      <p class="eyebrow">STEP 01</p><h2>Pemeriksaan awal</h2><p class="muted">Masukkan username tiktok mu.</p>
       <form id="username-form">
         <label for="username">Username TikTok</label>
         <div class="username-input"><span>@</span><input id="username" name="username" placeholder="usernamekamu" autocomplete="off" maxlength="24" required><button class="button primary" type="submit">Periksa akun</button></div>
@@ -30,13 +30,13 @@
     <section id="requirements-panel" class="panel hidden">
       <div class="panel-top"><div><p class="eyebrow">STEP 02</p><h2>Persiapkan akunmu</h2></div><button id="change-user" class="text-button">Ganti akun</button></div>
       <div id="selected-profile" class="selected-profile"></div>
-      <p class="muted">Salin persyaratan di bawah, pasang ke akun tiktok,lalu klik mulai pengecekan.</p>
+      <p class="muted">Salin persyaratan di bawah, pasang ke akun tiktok, lalu klik mulai pengecekan</p>
       <div class="requirement-grid">
         <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">CN</span><div><h3>Clan Name</h3><p>Gunakan salah satu CN berikut.</p></div></div><div id="cn-list" class="copy-list"></div></article>
         <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">BIO</span><div><h3>Bio marga</h3><p>Tambahkan salah satu teks bio.</p></div></div><div id="bio-list" class="copy-list"></div></article>
         <article class="requirement-card"><div class="requirement-title"><span class="requirement-icon">#</span><div><h3>Hashtag video</h3><p>Salah satu hashtag harus ada di caption video terbaru.</p></div></div><div id="hashtag-list" class="copy-list"></div></article>
       </div>
-      <div class="check-area"><div><h3>Semua sudah disiapkan?</h3><p class="muted">Pemeriksaan menggunakan data profil yang sudah diperbarui melalui username yang kamu berikan sebelumya.</p></div><button id="run-check" class="button primary large">Mulai Pengecekan <span>↗</span></button></div>
+      <div class="check-area"><div><h3>Semua sudah disiapkan?</h3><p class="muted">Pemeriksaan menggunakan data profil yang sudah diperbarui melalui username yang kamu berikan sebelumnya</p></div><button id="run-check" class="button primary large">Mulai Pengecekan <span>↗</span></button></div>
       <div id="check-result" class="check-result hidden" aria-live="polite"></div>
     </section>
 
@@ -55,7 +55,7 @@
       <p id="age-message" class="status-message" role="status"></p>
     </section>
   </main>
-  <footer class="footer wrap"><span>KIZOKU TEAM</span><span>Selection Venue</span></footer>
+  <footer class="footer wrap"><span>KIZOKU TEAM</span><span>Selection portal</span></footer>
   <script src="/selection.js" defer></script>
 </body>
-</html>
+  </html>
