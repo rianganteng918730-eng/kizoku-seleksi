@@ -64,3 +64,9 @@ body::after{content:"";position:fixed;inset:-18%;z-index:-2;pointer-events:none;
 .step-track{max-width:520px}
 .step-track>i{width:55px;flex:0 1 55px}
 @media(max-width:520px){.step-track{gap:7px}.step-track>i{width:20px;flex-basis:20px}.step{gap:5px}.step span{font-size:9px}.step b{width:26px;height:26px}}
+
+/* Gunakan satu sumber logo yang sama pada header, hero, dan identitas marga. */
+.brand-mark{overflow:hidden;padding:3px;background:rgba(5,16,30,.72)}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;transform:rotate(-45deg);border-radius:2px}
+.about-symbol{overflow:hidden;padding:7px;background:rgba(5,16,30,.42)}
+.about-symbol img{display:block;width:100%;height:100%;object-fit:contain;border-radius:3px}
