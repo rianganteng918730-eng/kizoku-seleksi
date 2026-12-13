@@ -1,0 +1,66 @@
+{
+  "clanName": "KIZOKU TEAM",
+  "tagline": "Kizoku Team — tempat membangun persaudaraan dan berkembang bersama.",
+  "introduction": "KIZOKU adalah marga yang mengutamakan kebersamaan, kreativitas, dan rasa saling menghargai. Setiap anggota diharapkan menjaga nama baik marga serta mengikuti ketentuan yang berlaku.",
+  "logo": "/assets/kizoku.png",
+  "admins": [
+    {
+      "name": "Reyzz",
+      "role": "Founder",
+      "image": "/assets/admin/Reyz.jpg",
+      "description": "Founder adalah sosok yang memikul tanggung jawab penuh atas seluruh anggota marga."
+    },
+    {
+      "name": "Riann",
+      "role": "Co-Founder",
+      "image": "/assets/admin/Rian.jpg",
+      "description": "sosok pendamping founder yang membantu founder dalam urusan marga."
+    },
+    {
+      "name": "Ranz",
+      "role": "Leader",
+      "image": "/assets/admin/Ranz.jpg",
+      "description": "Tambahkan informasi admin di sini."
+    },
+    {
+      "name": "Paijo",
+      "role": "Admin Collab",
+      "image": "/assets/admin/Paijo.jpg",
+      "description": "Sosok admin anomali, yg bekerja di balik layar (itulah uchiha Paijo)"
+    },
+    {
+      "name": "Ziee",
+      "role": "Admin Editor",
+      "image": "/assets/admin/Ziee.jpg",
+      "description": "Tambahkan informasi admin di sini."
+    }
+  ],
+  "requirements": {
+    "cn": [
+      "𝖋𝖙`𝐊𝐙𝐓",
+      "𝐊𝐢𝐳𝐨𝐤𝐮",
+      "カゼ"
+    ],
+    "bio": [
+      "𝗣𝗮𝗿𝘁 𝗢𝗳 𝗞𝗶𝘇𝗼𝗸𝘂 𝗧𝗲𝗮𝗺"
+    ],
+    "hashtags": [
+      "#kizokuteam",
+      "#margakzt"
+    ]
+  },
+  "selection": {
+    "videosToCheck": 8,
+    "requireNickname": true,
+    "requireBio": false,
+    "requireHashtag": true,
+    "minimumFollowers": 30,
+    "minimumAge": 14
+  },
+  "links": {
+    "generation1": "https://chat.whatsapp.com/IQ8aaXdOnvQFxRDPVLZpnk?s=cl&p=a&iam=2",
+    "generation2": "",
+    "generation3": ""
+  },
+  "groupDescription": "Selamat! Kamu telah melewati pemeriksaan awal KIZOKU. Pilih grup generasi yang sesuai untuk melanjutkan proses bergabung. Pastikan membaca peraturan grup setelah masuk."
+}
