@@ -15,15 +15,21 @@ async function loadConfig() {
     const aboutLogo = $("#about-logo");
     [logo, brandLogo, aboutLogo].forEach((image) => {
       if (!image) return;
+      image.alt = "Logo KIZOKU";
       image.src = logoSource;
-      image.addEventListener("load", () => {
-        image.classList.add("loaded");
-        if (image === logo) $(".logo-fallback").style.display = "none";
-      }, { once: true });
-      image.addEventListener("error", () => {
-        image.classList.add("image-error");
-        if (image === logo) $(".logo-fallback").style.display = "grid";
-      }, { once: true });
+      if (image === logo) {
+        const fallback = $(".logo-fallback");
+        if (fallback) fallback.style.display = "none";
+        image.style.display = "block";
+        image.addEventListener("error", () => {
+          image.style.display = "none";
+          if (fallback) fallback.style.display = "grid";
+        }, { once: true });
+        image.addEventListener("load", () => {
+          image.style.display = "block";
+          if (fallback) fallback.style.display = "none";
+        }, { once: true });
+      }
     });
     admins = Array.isArray(config.admins) ? config.admins : [];
     renderAdmins();
@@ -100,4 +106,4 @@ if (menuToggle && menuDropdown) {
       menuToggle.setAttribute("aria-expanded", "false");
     }
   });
-}
+                            }
