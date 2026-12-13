@@ -16,12 +16,12 @@ async function loadGroupPage() {
     const response = await fetch("/api/config");
     if (!response.ok) throw new Error("Konfigurasi grup tidak dapat dimuat.");
     const config = await response.json();
-    $("#group-description").textContent = config.groupDescription || "Silakan pilih grup generasi yang tersedia.";
+    $("#group-description").textContent = config.groupDescription || "Silakan pilih grup gen yang tersedia.";
     const links = config.links || {};
     const items = [
-      ["generation1", "Grup Generasi 1"],
-      ["generation2", "Grup Generasi 2"],
-      ["generation3", "Grup Generasi 3"]
+      ["gen1", "Grup Gen 1"],
+      ["gen2", "Grup Gen 2"],
+      ["gen3", "Grup Gen 3"]
     ].filter(([key]) => typeof links[key] === "string" && /^https:\/\//i.test(links[key]));
 
     $("#group-links").innerHTML = items.map(([key, label]) =>
