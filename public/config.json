@@ -20,7 +20,7 @@
       "name": "Ranz",
       "role": "Leader",
       "image": "/assets/admin/Ranz.jpg",
-      "description": "Tambahkan informasi admin di sini."
+      "description": "Sosok admin yang memimpin dan memandu admin lain selain founder dan co-founder"
     },
     {
       "name": "Paijo",
@@ -32,7 +32,7 @@
       "name": "Ziee",
       "role": "Admin Editor",
       "image": "/assets/admin/Ziee.jpg",
-      "description": "Tambahkan informasi admin di sini."
+      "description": "Sosok yang bertanggung jawab dalam hal mengedit,terutama Collab dan lain lain"
     }
   ],
   "requirements": {
